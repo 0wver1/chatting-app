@@ -1,0 +1,11 @@
+.chat-app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #f0f2f5; /* A light grey background for the app */
+}
+
+.dark-mode .chat-app-container {
+  background-color: #000000;
+}

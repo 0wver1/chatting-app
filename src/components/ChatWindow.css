@@ -1,0 +1,234 @@
+/* Placeholder for when no chat is open */
+.chat-window-placeholder-container {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f0f2f5;
+  border-bottom: 6px solid #43c960;
+}
+
+.chat-window-placeholder-content h2 {
+  font-size: 2rem;
+  font-weight: 300;
+  color: #41525d;
+}
+
+.chat-window-placeholder-content p {
+  color: #667781;
+}
+
+/* Main Chat Window */
+.chat-window {
+  flex-grow: 1; /* This is better than flex: 0.65 for responsiveness */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background-color: #f0f2f5;
+  border-left: 1px solid #d1d7db;
+}
+
+.chat-header-user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.chat-header-text span {
+  font-weight: 500;
+}
+.chat-header-text p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #6a7175;
+}
+
+.chat-header-icons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Chat Body - With WhatsApp Background */
+.chat-body {
+  flex-grow: 1;
+  padding: 20px 0;
+  overflow-y: auto;
+  background-color: #e5ddd5;
+  background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDA5IiBoZWlnaHQ9IjQwOSIgdmlld0JveD0iMCAwIDQwOSA0MDkiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImEiIHdpZHRoPSI1NyIgaGVpZ2h0PSI1NyIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTcgMjhsMSA3IDYtNCAxLTgtNSA1em0yMSAyMWwtNiA0IDEtOCA1IDUgMSA3em0yMS00MmwtNSA1LTYtNCAxIDcgNSA1em0tNDIgMGw2LTRhOCA4IDAgMCAxIDEtOCA1IDUgMCAwIDAtNSA1em00MiAyMWwtNiA0LTEtOCA1IDUgNi00em0tMjEgMjFsNSA1IDYtNC0xLTgtNiA0em0tMjEtNDJsMSA3IDYtNC0xLTgtNSA1em0yMSAyMWwtNiA0IDEtOCA1IDUgMSA3em0yMS00MmwtNSA1LTYtNCAxIDcgNSA1em0tNDIgMGw2LTRhOCA4IDAgMCAxIDEtOCA1IDUgMCAwIDAtNSA1em00MiAyMWwtNiA0LTEtOCA1IDUgNi00em0tMjEgMjFsNSA1IDYtNC0xLTgtNiA0em0yMS0yMWw1IDYtNC0xLTgtNiA0em0tMjEgMjFsLTYgNC0xLTggNSA1em0yMS00MmwtNSA1LTYtNCAxIDcgNSA1em0tNDIgMGw2LTRhOCA4IDAgMCAxIDEtOCA1IDUgMCAwIDAtNSA1em00MiAyMWwtNiA0LTEtOCA1IDUgNi00em0tMjEgMjFsNSA1IDYtNC0xLTgtNiA0em0tMjEtNDJsMSA3IDYtNC0xLTgtNSA1em0yMSAyMWwtNiA0IDEtOCA1IDUgMSA3em0yMS00MmwtNSA1LTYtNCAxIDcgNSA1em0tNDIgMGw2LTRhOCA4IDAgMCAxIDEtOCA1IDUgMCAwIDAtNSA1em00MiAyMWwtNiA0LTEtOCA1IDUgNi00em0tMjEgMjFsNSA1IDYtNC0xLTgtNiA0em0tNDIgNDJsNSA1IDYtNC0xLTgtNiA0em0yMS0yMWwtNiA0LTEtOCA1IDUgNi00em0yMSAyMWw1IDYtNC0xLTgtNiA0em0tMjEtNDJsLTYgNC0xLTggNSA1em0yMSAyMWwtNSA1LTYtNCAxIDcgNSA1em0yMS0yMWwtNiA0LTEtOCA1IDUgNi00em0tNDIgNDJsNi00YTEwIDEwIDAgMCAxIDEtOCA1IDUgMCAwIDAtNSA1em0yMS0yMWwtNiA0IDEtOCA1IDUgMSA3em0yMS00MmwtNSA1LTYtNCAxIDcgNSA1em0yMSAyMWw2LTRhMTAgMTAgMCAwIDEgMS04IDUgNSAwIDAgMC01IDV6bS0yMSAyMWwtNiA0LTEtOCA1IDUgNi00em0tMjEtNDJsNSA1IDYtNC0xLTgtNiA0em00MiAyMWw1IDYtNC0xLTgtNiA0em0tMjEtNDJsLTYgNC0xLTggNSA1em0yMSAyMWwtNSA1LTYtNCAxIDcgNSA1em0yMS0yMWwtNiA0LTEtOCA1IDUgNi00em0tNDIgNDJsNi00YTEwIDEwIDAgMCAxIDEtOCA1IDUgMCAwIDAtNSA1em0yMS0yMWwtNiA0IDEtOCA1IDUgMSA3em0yMS00MmwtNSA1LTYtNCAxIDcgNSA1em0yMSAyMWw2LTRhMTAgMTAgMCAwIDEgMS04IDUgNSAwIDAgMC01IDV6bS0yMSAyMWwtNiA0LTEtOCA1IDUgNi00em0tMjEtNDJsNSA1IDYtNC0xLTgtNiA0em00MiAyMWw1IDYtNC0xLTgtNiA0IiBmaWxsPSIjMDY4NzRhIiBmaWxsLW9wYWNpdHk9Ii4xIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2EpIi8+PC9zdmc+');
+}
+
+
+/* Composer */
+.chat-composer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #f0f2f5;
+}
+
+.composer-input {
+  flex-grow: 1;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.composer-input input {
+  width: 100%;
+  border: none;
+  background-color: transparent;
+  outline: none;
+}
+
+.composer-send-button {
+  background-color: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: #54656f;
+  cursor: pointer;
+}
+
+.typing-indicator {
+  color: #00a884 !important; /* Use WhatsApp green */
+  font-weight: 500;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-5px);
+  }
+  60% {
+    transform: translateY(-2px);
+  }
+}
+
+/* Dark Mode */
+.dark-mode .chat-window-placeholder-container {
+  background-color: #000000;
+  border-bottom-color: #000000;
+}
+
+.dark-mode .chat-window-placeholder-content h2 {
+  color: #f5f5f5;
+}
+
+.dark-mode .chat-window-placeholder-content p {
+  color: #a0a0a0;
+}
+
+.dark-mode .chat-header {
+  background-color: #1a1a1a;
+  border-left-color: #333;
+}
+
+.dark-mode .chat-header-text span {
+  color: #f5f5f5;
+}
+
+.dark-mode .chat-header-text p {
+  color: #a0a0a0;
+}
+
+.dark-mode .chat-body {
+  background-color: #0d0d0d;
+  background-image: none; /* Or a dark mode specific background */
+}
+
+.dark-mode .chat-composer {
+  background-color: #1a1a1a;
+}
+
+.dark-mode .composer-input {
+  background-color: #2a2a2a;
+}
+
+.dark-mode .composer-input input {
+  color: #f5f5f5;
+}
+
+.dark-mode .composer-send-button {
+  color: #a0a0a0;
+}
+
+/* Add this to the end of your ChatWindow.css file */
+.date-separator {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.date-separator span {
+  background-color: #e1f3fb; /* A light, neutral blue */
+  color: #597380; /* A darker, muted text color */
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+
+/* Dark Mode */
+.dark-mode .chat-window-placeholder-container {
+  background-color: #000000;
+  border-bottom-color: #000000;
+}
+
+.dark-mode .chat-window-placeholder-content h2 {
+  color: #f5f5f5;
+}
+
+.dark-mode .chat-window-placeholder-content p {
+  color: #a0a0a0;
+}
+
+.dark-mode .chat-header {
+  background-color: #1a1a1a;
+  border-left-color: #333;
+}
+
+.dark-mode .chat-header-text span {
+  color: #f5f5f5;
+}
+
+.dark-mode .chat-header-text p {
+  color: #a0a0a0;
+}
+
+.dark-mode .chat-body {
+  background-color: #0d0d0d;
+  background-image: none; /* Or a dark mode specific background */
+}
+
+.dark-mode .chat-composer {
+  background-color: #1a1a1a;
+}
+
+.dark-mode .composer-input {
+  background-color: #2a2a2a;
+}
+
+.dark-mode .composer-input input {
+  color: #f5f5f5;
+}
+
+.dark-mode .composer-send-button {
+  color: #a0a0a0;
+}
+
+.dark-mode .date-separator span {
+  background-color: #2a2a2a;
+  color: #a0a0a0;
+}

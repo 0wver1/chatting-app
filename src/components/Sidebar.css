@@ -1,0 +1,130 @@
+.sidebar {
+  flex: 0 0 70px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-right: 1px solid #d1d7db;
+}
+
+.sidebar-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.sidebar-profile-avatar .avatar-image,
+.sidebar-profile-avatar .avatar-fallback {
+  width: 45px;
+  height: 45px;
+  font-size: 1.5rem;
+}
+
+.sidebar-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-container {
+  font-size: 1.5rem;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #54656f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-container.active {
+  background-color: #f0f2f5;
+  color: #008069;
+}
+
+.icon-container:not(.active):hover {
+  background-color: #f0f2f5;
+}
+
+.sidebar-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-container.sign-out {
+  color: #e60023;
+}
+
+/* Styles for the animating hamburger icon */
+.hamburger-container {
+  font-size: 1.5rem;
+}
+
+.hamburger-icon {
+  width: 24px;
+  height: 24px;
+  position: relative;
+  transform: rotate(0deg);
+  transition: .5s ease-in-out;
+  cursor: pointer;
+}
+
+.hamburger-icon span {
+  display: block;
+  position: absolute;
+  height: 3px;
+  width: 100%;
+  background: #54656f;
+  border-radius: 9px;
+  opacity: 1;
+  left: 0;
+  transform: rotate(0deg);
+  transition: .25s ease-in-out;
+}
+
+.hamburger-icon span:nth-child(1) { top: 4px; }
+.hamburger-icon span:nth-child(2) { top: 11px; }
+.hamburger-icon span:nth-child(3) { top: 18px; }
+
+/* Animate to 'X' when open (when list is hidden) */
+.hamburger-icon.open span:nth-child(1) {
+  top: 11px;
+  transform: rotate(135deg);
+}
+.hamburger-icon.open span:nth-child(2) {
+  opacity: 0;
+  left: -60px;
+}
+.hamburger-icon.open span:nth-child(3) {
+  top: 11px;
+  transform: rotate(-135deg);
+}
+
+/* Dark Mode */
+.dark-mode .sidebar {
+  background-color: #1a1a1a;
+  border-right-color: #333;
+}
+
+.dark-mode .icon-container {
+  color: #a0a0a0;
+}
+
+.dark-mode .icon-container.active {
+  background-color: #2a2a2a;
+  color: #00a884;
+}
+
+.dark-mode .icon-container:not(.active):hover {
+  background-color: #2a2a2a;
+}
+
+.dark-mode .hamburger-icon span {
+  background: #a0a0a0;
+}
